@@ -1,0 +1,220 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e0ecff, #f3e8ff);
+    color: #1e293b;
+    margin: 0;
+    padding: 32px 16px;
+}
+
+.container {
+    max-width: 860px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 32px 40px;
+    border-top: 6px solid #4f46e5;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(30, 27, 75, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #1e1b4b;
+    margin-top: 0;
+}
+
+h2 {
+    color: #4f46e5;
+    font-size: 20px;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+h3 {
+    color: #1e1b4b;
+    border-left: 4px solid #4f46e5;
+    padding-left: 10px;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+}
+
+th:last-child, td:last-child {
+    border-right: none;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+th {
+    background-color: #4f46e5;
+    color: white;
+}
+
+tr:nth-child(2) th {
+    background-color: #6366f1;
+}
+
+td {
+    text-align: center;
+}
+
+td:first-child {
+    text-align: left;
+    font-weight: 600;
+}
+
+tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+
+tr:not(#terbaik):hover td {
+    background-color: #eef2ff;
+}
+
+/* Baris model terbaik (menyasar satu elemen lewat id) */
+#terbaik {
+    background-color: #c6f6d5;
+    font-weight: bold;
+    color: #14532d;
+}
+
+/* Kesimpulan */
+ul {
+    line-height: 1.9;
+}
+
+.tanda {
+    background-color: yellow;
+    font-style: italic;
+    padding: 0 4px;
+    border-radius: 3px;
+}
+
+a {
+    color: #4f46e5;
+    font-weight: 600;
+}
+
+/* Hasil JavaScript */
+.hasil {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.hasil p {
+    flex: 1;
+    min-width: 220px;
+    margin: 0;
+    padding: 14px 18px;
+    background-color: #eef2ff;
+    border-left: 4px solid #4f46e5;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #312e81;
+}
+
+/* Form */
+.kotak-form {
+    background-color: #f1f1f4;
+    padding: 24px;
+    margin: 28px 0 0 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.kotak-form h3 {
+    margin-top: 0;
+}
+
+.baris {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.baris label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input[type="text"], select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+}
+
+input[type="text"]:focus, select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px 16px 14px 16px;
+    margin: 0 0 16px 0;
+}
+
+legend {
+    font-weight: 600;
+    font-size: 14px;
+    padding: 0 6px;
+}
+
+fieldset label {
+    margin-right: 18px;
+}
+
+input[type="radio"] {
+    accent-color: #4f46e5;
+    margin-right: 4px;
+}
+
+button {
+    padding: 10px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.btn-reset {
+    background-color: white;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+.btn-kirim {
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    margin-left: 6px;
+}
